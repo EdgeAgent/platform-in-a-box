@@ -1,0 +1,10 @@
+{
+  "name": "demo-flow",
+  "steps": [
+    {"kind": "model", "agent": "writer", "prompt": "Draft the morning brief"},
+    {"kind": "memory_write", "entity": "Brief", "claim": "Morning brief drafted by the demo workflow", "source": "workflow file"},
+    {"kind": "memory_recall", "task": "What is the platform rule about approval?", "budget": 800},
+    {"kind": "data_put", "title": "Morning brief", "body": "The brief: gate first, then work."},
+    {"kind": "data_search", "query": "gate"}
+  ]
+}
