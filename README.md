@@ -7,6 +7,7 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 ![Platform in a Box — one machine, one gate](assets/banner.webp)
+![Platform in a Box — real demo run: the gate blocks an unapproved run, approves, executes exactly once, then refuses a second run](assets/demo.png)
 
 **A sovereign AI platform that fits on one machine.** Models, agents,
 workflows, memory and data — running locally, started with one command,
