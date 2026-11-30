@@ -1,4 +1,8 @@
+![Platform in a Box — one machine, one gate](assets/banner.png)
+
 # Platform in a Box
+
+<img align="right" src="assets/icon.png" alt="Platform in a Box icon" width="110">
 
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Tests](https://img.shields.io/badge/tests-22%20passing-brightgreen)
@@ -6,8 +10,13 @@
 ![Kubernetes](https://img.shields.io/badge/kubernetes-none-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-![Platform in a Box — one machine, one gate](assets/banner.webp)
 ![Platform in a Box — real demo run: the gate blocks an unapproved run, approves, executes exactly once, then refuses a second run](assets/demo.png)
+
+<p align="center">
+  <a href="https://github.com/EdgeAgent/memory-in-a-box"><strong>Memory in a Box</strong></a> ·
+  <a href="https://github.com/EdgeAgent/agent-company-os"><strong>Company OS</strong></a> ·
+  <a href="https://github.com/EdgeAgent"><strong>Edge Agency on GitHub</strong></a>
+</p>
 
 **A sovereign AI platform that fits on one machine.** Models, agents,
 workflows, memory and data — running locally, started with one command,
